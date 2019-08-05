@@ -1,4 +1,4 @@
-How to configure HVAC Wi-Fi without?
+How to configure HVAC Wi-Fi with CLI?
 ----------------------------
 
 To communicate with Homey HVAC must be connected to the same WiFi network where Homey is.
